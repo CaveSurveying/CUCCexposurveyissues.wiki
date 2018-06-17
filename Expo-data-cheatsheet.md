@@ -1,4 +1,4 @@
-**### How to checkout the databases**
+### How to checkout the databases
 Mercurial loser, tunneldata
 
 Get expo loser data: Download and run TortoiseHG
@@ -9,7 +9,7 @@ hg clone ssh://expo@expo.survex.com/loser
 
 Do the same with tunneldata repository (which is also mercurial type).
 
-**### How to rsync the background images**
+### How to rsync the background images
 Now you need to copy out the surveyscans, which are a vast set of binary files. First get the directory structure of the scans for all the years by getting a command window open in the directory containing the tunneldata directory and typing:
 
 rsync -av -f"+ */" -f"- *" expo@expo.survex.com:expofiles/surveyscans .
