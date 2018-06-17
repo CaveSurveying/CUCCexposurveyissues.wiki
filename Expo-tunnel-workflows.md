@@ -7,6 +7,7 @@ This makes sure your surveys are in the right position in a consistent coordinat
 1. Select and delete centrelines that joint the survey you are drawing up to the whole of the rest of the survey
 1. Select a centreline on the survey you want to keep, click on "Component" twice, then click Delete
 1. You can now use your centreline for drawing and importing onto
+1. If you are importing a big survey (eg tunnocksdeep) it can take up to 20 minutes.
 
 ### Generating GEOTIFF
 This gives a file you can drop into QGIS and create finished maps
