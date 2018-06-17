@@ -22,6 +22,9 @@ Now you should be able to run tunnel and look at your data
 
 (If you get a background image not loading, check the full file name for it; in case it starts with "expofiles/surveyscans" and delete the "expofiles" part of the file path)
 
+For windows users, Julian and I couldn't get whole directories updated. Becka asked Wookey who said I could use "ftp or sftp or sshfs (is there a puttyfs?) or webdav, or the built-in 'remote files' thing on internet exporer (whch is relly
+webdav). Or login and use wget or scp. There are lots of ways to move files on the internet. They should all work" ... but Julian said this would only do one file at a time. I ended up using a memory stick from people with Linux or Mac machines.
+
 ### How to Upload new/fixed survey scans
 
 You can add files in and do it the other direction like so:
