@@ -18,7 +18,7 @@ This gives a file you can drop into QGIS and create finished maps
 1. Go to "print" tab and set: dots/inch to "600" and hit return, set ESPGcode to "EPSG:32633", Click [X] Transparent, Dropdown select "Full draw"; then click on PNG button.
 1. Find the Geotiff file in same directory as the png file you generated.  (It was made by running gdal_translate on the command line)
 1. Check it works by dragging into QGIS with a 10m terrain background to show it's in the right place
-1. Upload to rsync -av geotiffsurveys/ expo@expo.survex.com:expofiles/geotiffsurveys/
+1. Upload to rsync -avn geotiffsurveys/ expo@expo.survex.com:expofiles/geotiffsurveys/ (the -n dryruns the upload; rerun again with just -av)
 
 ### Adding a new file to loser or tunneldata repositories
 1. Open command line into directory for tunneldata or loser, which are Mercurial repositories.  (or you can be in any subdirectory below these top levels at your convenience.)
