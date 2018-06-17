@@ -28,4 +28,4 @@ webdav). Or login and use wget or scp. There are lots of ways to move files on t
 ### How to Upload new/fixed survey scans
 
 You can add files in and do it the other direction like so:
-rsync -av surveyscans/2017/ expo@expo.survex.com:expofiles/surveyscans/2017/
+`rsync -av surveyscans/2017/ expo@expo.survex.com:expofiles/surveyscans/2017/`
