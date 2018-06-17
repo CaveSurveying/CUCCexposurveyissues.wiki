@@ -21,3 +21,8 @@ rsync -av expo@expo.survex.com:expofiles/surveyscans/2017/ surveyscans/2017/
 Now you should be able to run tunnel and look at your data
 
 (If you get a background image not loading, check the full file name for it; in case it starts with "expofiles/surveyscans" and delete the "expofiles" part of the file path)
+
+### How to Upload new/fixed survey scans
+
+You can add files in and do it the other direction like so:
+rsync -av surveyscans/2017/ expo@expo.survex.com:expofiles/surveyscans/2017/
