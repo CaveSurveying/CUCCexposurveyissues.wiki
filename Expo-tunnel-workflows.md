@@ -18,3 +18,12 @@ This gives a file you can drop into QGIS and create finished maps
 1. Find the Geotiff file in same directory as the png file you generated.  (It was made by running gdal_translate on the command line)
 1. Check it works by dragging into QGIS with a 10m terrain background to show it's in the right place
 1. Upload to rsync -av geotiffsurveys/ expo@expo.survex.com:expofiles/geotiffsurveys/
+
+### Adding a new file to loser or tunneldata repositories
+1. Open command line into directory for tunneldata or loser, which are Mercurial repositories.  (or you can be in any subdirectory below these top levels at your convenience.)
+1. Type "hg pull" then "hg update" to bring in latest stuff from the server.
+1. If something did get onto the server in the meantime, you might need to do "hg merge" 
+1. Type "hg add <filename>" (if it is brand new) then "hg commit <filename>"
+1. Now it open a text editor (most likely VI) where you have to enter a commit message.
+1. If in VI then hit "i" to enter insert mode, type your message (eg "fixed up <filename>"), hit Escape, then ":wq" and return.
+1. Now do "hg push" to send it back to the server
