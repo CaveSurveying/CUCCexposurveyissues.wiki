@@ -28,3 +28,11 @@ This gives a file you can drop into QGIS and create finished maps
 1. Now it open a text editor (most likely VI) where you have to enter a commit message.
 1. If in VI then hit "i" to enter insert mode, type your message (eg "fixed up <filename>"), hit Escape, then ":wq" and return.
 1. Now do "hg push" to send it back to the server
+
+### Making a QGIS map
+1. Download the 10m lidar data from:  http://expo.survex.com/expofiles/geotiffsurveys/  (it's called ALS_DGM_10M_UTM33N_clipped2.tif)
+1. Drag and drop into QGIS
+1. Right click on the layer name, select Properties, then the Style tab, then Render type: Hillshade, then Resampling: Zoomed in: Bilinear.
+1. Download one of the tiff surveys, eg 264pre2018.tiff, then drag-and-drop onto QGIS.  Right-click on the name and choose zoom-to-layer
+1. The much better 1m layer (which we cannot publish, [receipt](http://expo.survex.com/expofiles/terrain/1m_lidar_receipt.pdf)) is kept offline and can be copied down with "scp expo@expo.survex.com:expofiles_offline/als_dgm_1m.txt ."  
+1. That file gets the CRS wrong, so right click and select "Set Layer CRS" and set to "EPSG:32633".  Now you can hillshade and overlay the tunnel surveys.
