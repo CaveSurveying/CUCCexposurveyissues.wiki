@@ -36,3 +36,6 @@ This gives a file you can drop into QGIS and create finished maps
 1. Download one of the tiff surveys, eg 264pre2018.tiff, then drag-and-drop onto QGIS.  Right-click on the name and choose zoom-to-layer
 1. The much better 1m layer (which we cannot publish, [receipt](http://expo.survex.com/expofiles/terrain/1m_lidar_receipt.pdf)) is kept offline and can be copied down with "scp expo@expo.survex.com:expofiles_offline/als_dgm_1m.txt ."  
 1. That file gets the CRS wrong, so right click and select "Set Layer CRS" and set to "EPSG:32633".  Now you can hillshade and overlay the tunnel surveys.
+1. Download the ents1.csv, and add it in QGIS using the Add Delimited Text Layer ',' button (drag and drop won't do it for this one). Select file format 'CSV' and accept the defaults. CRS should be picked up by default = UTM 33N.
+1. On Layers Panel right click > properties on ents1m. Select Labels and Label with 'name'. Click OK. You now have named entrance locations.
+1. Select Plugins > Manage and install plugins. Select OpenLayers Plugin > Install plugin. Select Web > OpenLayers plugin and select your basemap (e.g. OSM, Bing etc.). N.B. these are online web map services only - not cache-able - but can be used for printouts.
