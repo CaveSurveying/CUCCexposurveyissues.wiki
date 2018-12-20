@@ -32,9 +32,10 @@ This gives a file you can drop into QGIS and create finished maps
 ### Making a QGIS map
 
 To make a pretty map that is also informative you will need to have several geographical layers that you can use:
-- terrain data: elevation data in the format of a digital elevation model (DEM) which are available at several different resolutions. Available on the expo server are 90m, 10m and 1m DEMs. Additionally, for map-making purposes, I have generated some hillshade files and some contour ggeopackages. Directory: http://expo.survex.com/expofiles/terrain
+- terrain data: elevation data in the format of a digital elevation model (DEM) which are available at several different resolutions. Available on the expo server are 90m, 10m and 1m DEMs. Additionally, for map-making purposes, I have generated some hillshade files and some contour geopackages. Directory: http://expo.survex.com/expofiles/terrain
 - cave passage maps as geotiffs: these are tunnel sketches but they are geographically referenced in the Austrian UTM coordinate reference system (CRS), which is UTM 33N. In QGIS the code corresponding to this CRS is EPSG:32633. It is important that all of your layers have been projected in the same CRS when you import them into QGIS.
 - cave passage centreline data as shapefiles: these data can be generated in QGIS using a plugin created by Patrick Warren (available here, but needs updating for use in QGIS releases after 2.8 (ie releases using python 3): https://github.com/patrickbwarren/qgis-survex-import). Data for passages up until 2018 is available in this directory: _to be created when Katey puts it up_ . These shapefiles have been generated according to year that the passage was found and also according to what cave it is. Useful for more overview maps. Schoenberg cave system also available.
+- It can also sometimes be nice to add photos of cave passage if appropriate. These are available here, listed by year taken: http://expo.survex.com/expofiles/photos
 
 1. Download the 10m lidar data from:  http://expo.survex.com/expofiles/geotiffsurveys/  (it's called ALS_DGM_10M_UTM33N_clipped2.tif)
 1. Drag and drop into QGIS
