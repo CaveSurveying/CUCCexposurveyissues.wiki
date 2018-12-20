@@ -30,3 +30,7 @@ webdav). Or login and use wget or scp. There are lots of ways to move files on t
 You can add files in and do it the other direction like so:
 
 `rsync -av surveyscans/2017/ expo@expo.survex.com:expofiles/surveyscans/2017/`
+
+If using windows, you will need to download and install pscp.exe to upload to expofiles. Put the .exe application somewhere useful, eg Desktop. Then perform this command from cmd window:
+
+`pscp directory/directory/surveyscans/year/wallet/filename.jpg expo@expo.survex.com:expofiles/surveyscans/year/wallet`
