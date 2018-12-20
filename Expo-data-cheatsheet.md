@@ -31,6 +31,6 @@ You can add files in and do it the other direction like so:
 
 `rsync -av surveyscans/2017/ expo@expo.survex.com:expofiles/surveyscans/2017/`
 
-If using windows, you will need to download and install pscp.exe to upload to expofiles. Put the .exe application somewhere useful, eg Desktop. Then perform this command from cmd window:
+If using windows, you will need to download and install pscp.exe to upload to expofiles. Put the .exe application somewhere useful, eg Desktop. Then perform this command from cmd window (after navigating to your desktop in the command window):
 
 `pscp directory/directory/surveyscans/year/wallet/filename.jpg expo@expo.survex.com:expofiles/surveyscans/year/wallet`
